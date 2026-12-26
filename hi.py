@@ -7,3 +7,5 @@ elif hi=="admin":
     print("Hello, admmmmmin! Welcome back!")
 else:
     print(f"Hello, {hi}! Nice to meet you!")
+for i in range(5):
+    print(f"Hello, {hi}! This is message number {i+1}.")
